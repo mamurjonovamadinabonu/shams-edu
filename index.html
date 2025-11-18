@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shams O'quv Markazi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo" onclick="changePage('home')">
+                <div class="logo-circle">Sh</div>
+                <div class="logo-text">
+                    <div class="logo-main">SHAMS</div>
+                    <div class="logo-sub">o'quv markazi</div>
+                </div>
+            </div>
+            
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#" class="active" data-page="home">BOSH SAHIFA</a></li>
+                <li><a href="#" data-page="courses">KURSLAR</a></li>
+                <li><a href="#" data-page="teachers">O'QITUVCHILAR</a></li>
+                <li><a href="#" data-page="about">BIZ HAQIMIZDA</a></li>
+                <li><a href="#" data-page="contact">BOG'LANISH</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME PAGE -->
+    <div class="page active" id="home">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>SHAMS <br> o'quv markazi</h1>
+                <p class="hero-subtitle">Xalqaro toifali o'qituvchilar • Zamonaviy metodlar</p>
+                <div class="hero-features">
+                    <div class="hero-feature">✓ Milliy sertifikatlar</div>
+                    <div class="hero-feature">✓ IELTS va TOPIK</div>
+                    <div class="hero-feature">✓ 10000+ Bitiruvchilar</div>
+                </div>
+                <div class="cta-buttons">
+                    <a href="#" class="btn-primary" onclick="changePage('courses'); return false;">KURSLAR</a>
+                    <a href="#" class="btn-secondary" onclick="changePage('contact'); return false;">RO'YXATDAN O'TISH</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="mega-banner">
+                <h2>🎉 30% CHEGIRMA!</h2>
+                <p>Do'stingiz bilan keling yoki 2+ ta kursga yoziling!</p>
+            </div>
+
+            <div class="section-header">
+                <h2 class="section-title"><span>NIMA UCHUN</span> AYNAN SHAMS o'quv markazi?</h2>
+                <p class="section-subtitle">Biz bilan o'qishning afzalliklari</p>
+            </div>
+
+            <div class="grid">
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://avatars.mds.yandex.net/i?id=f45d1e0dc0abcaeaa506d9a6412a928691ae28b5-5858123-images-thumbs&n=13" alt="Team">
+                    </div>
+                    <div class="card-content">
+                        <h3>Xalqaro o'qituvchilar</h3>
+                        <p>IELTS va TOPIK sertifikatlarga ega professional ustozlar</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://avatars.mds.yandex.net/i?id=8c497e143e7185498a9af9556ef9c1686c7baac1-14913540-images-thumbs&n=13" alt="Study">
+                    </div>
+                    <div class="card-content">
+                        <h3>Zamonaviy xonalar</h3>
+                        <p>Mo'ljal Ishonch savdo markazi 3-4-qavatda qulay jihozlangan sinflar</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://avatars.mds.yandex.net/i?id=cbd7eab5fa216a74eb12542ea9cc17b48807bb20-12569850-images-thumbs&n=13" alt="Success">
+                    </div>
+                    <div class="card-content">
+                        <h3>Yuqori natijalar</h3>
+                        <p>IELTS, TOPIK, milliy sertifikatlar, DTM maksimal ball</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="section-header">
+                    <h2 class="section-title"><span>BIZNING</span> MUVAFFAQIYATLAR</h2>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">10000+</div>
+                        <div class="stat-label">Bitiruvchilar</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">40+</div>
+                        <div class="stat-label">O'qituvchilar</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Yo'nalishlar</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Yillik tajriba</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- COURSES PAGE -->
+    <div class="page" id="courses">
+        <section class="hero" style="min-height: 65vh;">
+            <div class="hero-content">
+                <div class="hero-badge">📚 15+ yo'nalish</div>
+                <h1>BIZNING KURSLAR</h1>
+                <p class="hero-subtitle">200,000 - 380,000 so'm • 30% chegirma</p>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="mega-banner">
+                <h2>💰 30% CHEGIRMA!</h2>
+                <p>Do'st bilan keling yoki 2+ kurs!</p>
+            </div>
+
+            <div class="section-header">
+                <h2 class="section-title"><span>TIL</span> KURSLARI</h2>
+            </div>
+
+            <div class="grid">
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://avatars.mds.yandex.net/i?id=0950a275582387e999a53c34e71e86ef240b8704-7042882-images-thumbs&n=13" alt="English">
+                        <div class="card-badge">⭐ TOP</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Ingliz tili</h3>
+                        <p>Umumiy ingliz tili, grammatika, leksika</p>
+                        <div class="card-footer">
+                            <div class="price">300,000/350,000 so'm</div>
+                            <button class="btn-small" onclick="enroll('Ingliz')">YOZILISH</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://avatars.mds.yandex.net/i?id=7fc8593bb2317dffe471366fc8184da26d90c8c2-4272115-images-thumbs&n=13" alt="IELTS">
+                        <div class="card-badge">🔥 8 BALL olgan o'quvchilarimiz bor</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>SAT/IELTS/CEFR</h3>
+                        <p>Xalqaro sertifikatlarga va CEFR ga tayyorgarlik</p>
+                        <div class="card-footer">
+                            <div class="price">350,000/300,000 so'm</div>
+                            <button class="btn-small" onclick="enroll('IELTS')">YOZILISH</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://avatars.mds.yandex.net/i?id=7c8d1c8b5852f0a411e1768784592638ce35f005-12941940-images-thumbs&n=13" alt="Russian">
+                    </div>
+                    <div class="card-content">
+                        <h3>Rus tili</h3>
+                        <p>Grammatika, milliy sertifikat, nutq ko'nikmalar</p>
+                        <div class="card-footer">
+                            <div class="price">380,000/350,000 so'm</div>
+                            <button class="btn-small" onclick="enroll('Rus')">YOZILISH</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://avatars.mds.yandex.net/i?id=c9ca3f2e4850fff316427a353ee2d5bc35bb3ab5-10242960-images-thumbs&n=13" alt="Korean">
+                    </div>
+                    <div class="card-content">
+                        <h3>Koreys tili</h3>
+                        <p>TOPIK tayyorgarlik va amaliy koreys tili</p>
+                        <div class="card-footer">
+                            <div class="price">250,000 so'm</div>
+                            <button class="btn-small" onclick="enroll('Koreys')">YOZILISH</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://avatars.mds.yandex.net/i?id=27b1508dbbff9bbc5da50693d2f180eb3d9f7b84-10697312-images-thumbs&n=13" alt="Uzbek">
+                    </div>
+                    <div class="card-content">
+                        <h3>Ona tili</h3>
+                        <p>Ona tili va adabiyoti, DTM, Milliy sertifikat</p>
+                        <div class="card-footer">
+                            <div class="price">250,000/350,000 so'm</div>
+                            <button class="btn-small" onclick="enroll('O\'zbek')">YOZILISH</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-header" style="margin-top: 5rem;">
+                <h2 class="section-title"><span>ANIQ</span> FANLAR</h2>
+            </div>
+
+            <div class="grid">
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?w=700&h=350&fit=crop" alt="Math">
+                    </div>
+                    <div class="card-content">
+                        <h3>Matematika</h3>
+                        <p>Algebra, geometriya, DTM tayyorgarlik, Milliy sertifikat</p>
+                        <div class="card-footer">
+                            <div class="price">250,000/350,000 so'm</div>
+                            <button class="btn-small" onclick="enroll('Matematika')">YOZILISH</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1636466497217-26a8cbeaf0aa?w=700&h=350&fit=crop" alt="Physics">
+                    </div>
+                    <div class="card-content">
+                        <h3>Fizika</h3>
+                        <p>DTM, Milliy sertifikat</p>
+                        <div class="card-footer">
+                            <div class="price">250,000/350,000 so'm</div>
+                            <button class="btn-small" onclick="enroll('Fizika')">YOZILISH</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=700&h=350&fit=crop" alt="Chemistry">
+                    </div>
+                    <div class="card-content">
+                        <h3>Kimyo</h3>
+                        <p>DTM/Milliy sertifikatga tayyorgarlik</p>
+                        <div class="card-footer">
+                            <div class="price">280,000/350,000 so'm</div>
+                            <button class="btn-small" onclick="enroll('Kimyo')">YOZILISH</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-header" style="margin-top: 5rem;">
+                <h2 class="section-title"><span>TABIY</span> FANLAR</h2>
+            </div>
+
+            <div class="grid">
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://avatars.mds.yandex.net/i?id=32ee3b33b601e97c5ca30574d87b5ea77a2d6ab6-10956341-images-thumbs&n=13" alt="Biology">
+                    </div>
+                    <div class="card-content">
+                        <h3>Biologiya</h3>
+                        <p>Milliy sertifikat/DTM</p>
+                        <div class="card-footer">
+                            <div class="price">280,000/350,000 so'm</div>
+                            <button class="btn-small" onclick="enroll('Biologiya')">YOZILISH</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-header" style="margin-top: 5rem;">
+                <h2 class="section-title"><span>IJTIMOIY</span> FANLAR</h2>
+            </div>
+
+            <div class="grid">
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1461360370896-922624d12aa1?w=700&h=350&fit=crop" alt="History">
+                    </div>
+                    <div class="card-content">
+                        <h3>Tarix</h3>
+                        <p>Milliy sertifikat/DTM/Majburiy</p>
+                        <div class="card-footer">
+                            <div class="price">350,00/250,000 so'm</div>
+                            <button class="btn-small" onclick="enroll('Tarix')">YOZILISH</button>
+                        </div>
+                    </div>
+                </div>
+
+                
+                  
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=700&h=350&fit=crop" alt="Law">
+                    </div>
+                    <div class="card-content">
+                        <h3>Huquq</h3>
+                        <p>Milliy sertifikat/DTM</p>
+                        <div class="card-footer">
+                            <div class="price">250,000 so'm</div>
+                            <button class="btn-small" onclick="enroll('Huquq')">YOZILISH</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-header" style="margin-top: 5rem;">
+                <h2 class="section-title"><span>QO'SHIMCHA</span> KURSLAR</h2>
+            </div>
+
+            <div class="grid">
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=700&h=350&fit=crop" alt="Kids">
+                        <div class="card-badge">👶 KIDS</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Kids guruhlar kursi</h3>
+                        <p>Prezident maktabiga tayyorlov/Mental arifmetika</p>
+                        <div class="card-footer">
+                            <div class="price">200,000 so'm</div>
+                            <button class="btn-small" onclick="enroll('Kids')">YOZILISH</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TEACHERS PAGE -->
+    <!-- TEACHERS PAGE - YANGILANGAN VERSIYA -->
+<div class="page" id="teachers">
+    <section class="hero" style="min-height: 65vh;">
+        <div class="hero-content">
+            <div class="hero-badge">👨‍🏫 15 ta mutaxassis</div>
+            <h1>O'QITUVCHILAR</h1>
+            <p class="hero-subtitle">Xalqaro toifali professional mutaxassislar</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="mega-banner">
+            <h2>🌟 ENG YAXSHI USTOZLAR!</h2>
+            <p>Xalqaro sertifikatlarga ega professional o'qituvchilar</p>
+        </div>
+
+        <div class="grid">
+            <!-- 1. ASRORJON HOMIDJONOV -->
+            <div class="card">
+                <div class="card-img">
+                    <img src="images/asrorjon.jpg" alt="Teacher">
+                    <div class="card-badge">🌍 XALQARO</div>
+                </div>
+                <div class="card-content">
+                    <h3>ASRORJON HOMIDJONOV</h3>
+                    <p style="color: #E31E24; font-weight: 700;">Ingliz tili • IELTS</p>
+                    
+                    <div class="tags">
+                        <span class="tag">Grammatika</span>
+                        <span class="tag">IELTS/CEFR/SAT</span>
+                        <span class="tag">DTM</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. FARHODJON AHMEDOV -->
+            <div class="card">
+                <div class="card-img">
+                    <img src="images/farhodjon.jpg" alt="Teacher">
+                    <div class="card-badge">🌍 XALQARO</div>
+                </div>
+                <div class="card-content">
+                    <h3>FARHODJON AHMEDOV</h3>
+                    <p style="color: #E31E24; font-weight: 700;">Ingliz tili</p>
+                    
+                    <div class="tags">
+                        <span class="tag">CEFR va IELTS</span>
+                        <span class="tag">DTM</span>
+                        <span class="tag">Grammatika</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. SHAXZODAXON XAMROLIYEVA - YANGI -->
+            <div class="card">
+                <div class="card-img">
+                    <img src="images/Shahzodaxon.jpg" alt="Teacher">
+                    <div class="card-badge">🌍 XALQARO</div>
+                </div>
+                <div class="card-content">
+                    <h3>SHAXZODAXON XAMROLIYEVA</h3>
+                    <p style="color: #E31E24; font-weight: 700;">Ingliz tili</p>
+                    
+                    <div class="tags">
+                        <span class="tag">Grammatika</span>
+                        <span class="tag">DTM</span>
+                        <span class="tag">Milliy sertifikat</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. JAMSHIDBEK G'ULOMQODIROV -->
+            <div class="card">
+                <div class="card-img">
+                    <img src="images/jamshidbek.jpg" alt="Teacher">
+                    <div class="card-badge">🏆 MILLIY</div>
+                </div>
+                <div class="card-content">
+                    <h3>JAMSHIDBEK G'ULOMQODIROV</h3>
+                    <p style="color: #E31E24; font-weight: 700;">Matematika</p>
+                    
+                    <div class="tags">
+                        <span class="tag">Matematika</span>
+                        <span class="tag">DTM</span>
+                        <span class="tag">Milliy sertifikat</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. HASANJON DOMLA ISMOILOV -->
+            <div class="card">
+                <div class="card-img">
+                    <img src="images/hasanjon.jpg" alt="Teacher">
+                    <div class="card-badge">🏆 MILLIY</div>
+                </div>
+                <div class="card-content">
+                    <h3>HASANJON DOMLA ISMOILOV</h3>
+                    <p style="color: #E31E24; font-weight: 700;">Matematika</p>
+                    
+                    <div class="tags">
+                        <span class="tag">Matematika</span>
+                        <span class="tag">DTM</span>
+                        <span class="tag">Milliy sertifikat</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. ERGASHEV AZIZBEK - YANGI -->
+            <div class="card">
+                <div class="card-img">
+                    <img src="images/Azizbek.jpg" alt="Teacher">
+                   
+                </div>
+                <div class="card-content">
+                    <h3>ERGASHEV AZIZBEK</h3>
+                    <p style="color: #E31E24; font-weight: 700;">Matematika</p>
+                    
+                    <div class="tags">
+                        <span class="tag">Matematika</span>
+                        <span class="tag">DTM</span>
+                        <span class="tag">Milliy sertifikat</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. IQBOLJON MAMASOLIYEV -->
+            <div class="card">
+                <div class="card-img">
+                    <img src="images/iqboljon2.jpg" alt="Teacher">
+                    <div class="card-badge">🏆 MILLIY</div>
+                </div>
+                <div class="card-content">
+                    <h3>IQBOLJON MAMASOLIYEV</h3>
+                    <p style="color: #E31E24; font-weight: 700;">Fizika</p>
+                    
+                    <div class="tags">
+                        <span class="tag">Fizika</span>
+                        <span class="tag">DTM</span>
+                        <span class="tag">Milliy sertifikat</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. IQBOLJON KAMOLIDDINOV -->
+            <div class="card">
+                <div class="card-img">
+                    <img src="images/iqboljon.jpg" alt="Teacher">
+                    <div class="card-badge">🏆 MILLIY</div>
+                </div>
+                <div class="card-content">
+                    <h3>IQBOLJON KAMOLIDDINOV</h3>
+                    <p style="color: #E31E24; font-weight: 700;">Kimyo</p>
+                   
+                    <div class="tags">
+                        <span class="tag">Kimyo</span>
+                        <span class="tag">DTM</span>
+                        <span class="tag">Milliy sertifikat</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9. NARGIZA HASANOVA -->
+            <div class="card">
+                <div class="card-img">
+                    <img src="images/nargiza.jpg" alt="Teacher">
+                    <div class="card-badge">🏆 MILLIY</div>
+                </div>
+                <div class="card-content">
+                    <h3>NARGIZA HASANOVA</h3>
+                    <p style="color: #E31E24; font-weight: 700;">Rus tili</p>
+                    
+                    <div class="tags">
+                        <span class="tag">DTM</span>
+                        <span class="tag">Suhbatlashuv</span>
+                        <span class="tag">Milliy sertifikat</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10. BAHTIYOR ABDURAZZOQOV - YANGI -->
+            <div class="card">
+                <div class="card-img">
+                    <img src="images/bahtiyor.jpg" alt="Teacher">
+                </div>
+                <div class="card-content">
+                    <h3>BAHTIYOR ABDURAZZOQOV</h3>
+                    <p style="color: #E31E24; font-weight: 700;">Biologiya</p>
+                    
+                    <div class="tags">
+                        <span class="tag">Biologiya</span>
+                        <span class="tag">DTM</span>
+                        <span class="tag">Milliy sertifikat</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 11. ILYOSBEK G'ANIYEV -->
+            <div class="card">
+                <div class="card-img">
+                    <img src="images/ilyosbek.jpg" alt="Teacher">
+                    <div class="card-badge">🏆 MILLIY</div>
+                </div>
+                <div class="card-content">
+                    <h3>ILYOSBEK G'ANIYEV</h3>
+                    <p style="color: #E31E24; font-weight: 700;">Biologiya</p>
+                    
+                    <div class="tags">
+                        <span class="tag">Biologiya</span>
+                        <span class="tag">DTM</span>
+                        <span class="tag">Milliy sertifikat</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 12. NODIRBEK RAHMONNAZAROV - YANGI -->
+            <div class="card">
+                <div class="card-img">
+                    <img src="images/Nodirbek.jpg" alt="Teacher">
+                   
+                </div>
+                <div class="card-content">
+                    <h3>NODIRBEK RAHMONNAZAROV</h3>
+                    <p style="color: #E31E24; font-weight: 700;">Tarix • Huquq</p>
+                    
+                    <div class="tags">
+                        <span class="tag">Tarix</span>
+                        <span class="tag">Huquq</span>
+                        <span class="tag">DTM</span>
+                        <span class="tag">Milliy sertifikat</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 13. TESHABOYEVA UMIDAXON - YANGI -->
+            <div class="card">
+                <div class="card-img">
+                    <img src="images/umidaxon.jpg" alt="Teacher">
+                    
+                </div>
+                <div class="card-content">
+                    <h3>TESHABOYEVA UMIDAXON</h3>
+                    <p style="color: #E31E24; font-weight: 700;">Ona tili • Adabiyot</p>
+                    
+                    <div class="tags">
+                        <span class="tag">Ona tili</span>
+                        <span class="tag">Adabiyot</span>
+                        <span class="tag">DTM</span>
+                        <span class="tag">Milliy sertifikat</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 14. XOLDAROVA DILOROMXON - YANGI -->
+            <div class="card">
+                <div class="card-img">
+                    <img src="images/diloromxon.jpg" alt="Teacher">
+                    
+                </div>
+                <div class="card-content">
+                    <h3>XOLDAROVA DILOROMXON</h3>
+                    <p style="color: #E31E24; font-weight: 700;">Tarix</p>
+                    
+                    <div class="tags">
+                        <span class="tag">Tarix</span>
+                        <span class="tag">DTM</span>
+                        <span class="tag">Milliy sertifikat</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 15. NASRIDDINOVA GULNOZA - YANGI -->
+            <div class="card">
+                <div class="card-img">
+                    <img src="images/GULNOZAXON.jpg" alt="Teacher">
+                    
+                </div>
+                <div class="card-content">
+                    <h3>NASRIDDINOVA GULNOZA</h3>
+                    <p style="color: #E31E24; font-weight: 700;">Ona tili • Adabiyot</p>
+                    
+                    <div class="tags">
+                        <span class="tag">Ona tili</span>
+                        <span class="tag">Adabiyot</span>
+                        <span class="tag">DTM</span>
+                        <span class="tag">Milliy sertifikat</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+    <!-- ABOUT PAGE -->
+    <div class="page" id="about">
+        <section class="hero" style="min-height: 65vh;">
+            <div class="hero-content">
+                <div class="hero-badge">📍 Mo'ljal Ishonch savdo markazi 3-4- qavatlar</div>
+                <h1>BIZ HAQIMIZDA</h1>
+                <p class="hero-subtitle">2020-yildan beri Farg'onada siz bilanmiz</p>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="form-section">
+                <div>
+                    <img src="images/shams.jpg" alt="Education" style="width: 100%; height: 600px; object-fit: cover; border-radius: 30px; box-shadow: 0 20px 60px rgba(0,0,0,0.15);">
+                </div>
+                <div>
+                    <h2 style="font-size: 3rem; font-weight: 900; margin-bottom: 2rem;">
+                        <span style="background: linear-gradient(135deg, #E31E24, #B91C1C); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">SHAMS </span>o'quv markazi
+                    </h2>
+                    <p style="font-size: 1.2rem; line-height: 2; color: #6B7280; margin-bottom: 2rem;">
+                        Bizning jamoamiz 2020-yildan beri Farg'ona viloyati Bag'dod tumanida zamonaviy ta'lim xizmatlarini ko'rsatib kelmoqdamiz. Bizda 10,000+ dan ortiq o'quvchilarimiz DTM imtihonidan yuqori natijalar ko'rsatgan.
+                    </p>
+                    <p style="font-size: 1.2rem; line-height: 2; color: #6B7280;">
+                        <strong style="color: #E31E24;">Mo'ljal Ishonch savdo markazi 3-4-qavatda</strong> joylashgan zamonaviy xonalarimizda xalqaro toifali o'qituvchilar dars beradilar.
+                    </p>
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="section-header">
+                    <h2 class="section-title">RAQAMLARDA <strong style="color:#E31E24">SHAMS</strong> o'quv markazi</h2>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">10000+</div>
+                        <div class="stat-label">Bitiruvchilar</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">40+</div>
+                        <div class="stat-label">O'qituvchilar</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Kurslar</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Yillik tajriba</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT PAGE -->
+    <div class="page" id="contact">
+        <section class="hero" style="min-height: 65vh;">
+            <div class="hero-content">
+                <h1>BOG'LANISH</h1>
+                <p class="hero-subtitle">Ro'yxatdan o'ting va 30% chegirma oling</p>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="form-section">
+                <div class="form-container">
+                    <h3>RO'YXATDAN <span>O'TISH</span></h3>
+                    <form onsubmit="return handleSubmit(event)">
+                        <div class="form-group">
+                            <label>Ismingiz *</label>
+                            <input type="text" name="name" required placeholder="To'liq ismingiz">
+                        </div>
+                        <div class="form-group">
+                            <label>Telefon *</label>
+                            <input type="tel" name="phone" required placeholder="+998 XX XXX XX XX">
+                        </div>
+                        <div class="form-group">
+                            <label>Kurs *</label>
+                            <select name="course" required>
+                                <option value="">Tanlang</option>
+                                <optgroup label="Tillar">
+                                    <option>Ingliz tili</option>
+                                    <option>IELTS</option>
+                                    <option>Rus tili</option>
+                                    <option>Koreys tili</option>
+                                    <option>O'zbek tili</option>
+                                </optgroup>
+                                <optgroup label="Aniq fanlar">
+                                    <option>Matematika</option>
+                                    <option>Fizika</option>
+                                    <option>Kimyo</option>
+                                </optgroup>
+                                <optgroup label="Tabiy fanlar">
+                                    <option>Biologiya</option>
+                                </optgroup>
+                                <optgroup label="Ijtimoiy fanlar">
+                                    <option>Tarix</option>
+                                    <option>Geografiya</option>
+                                    <option>Huquqshunoslik</option>
+                                </optgroup>
+                                <optgroup label="Qo'shimcha kurslar">
+                                    <option>Kids guruhlar kursi</option>
+                                </optgroup>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Qo'shimcha</label>
+                            <textarea name="additional" placeholder="Do'stingiz bilan kelasizmi? 2+ kurs?"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">YUBORISH</button>
+                    </form>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div class="info-content">
+                            <h4>MANZIL</h4>
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d776.2423452689785!2d71.21389309597375!3d40.458540442249415!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38bb03000b42a583%3A0xe97e717b3b7ac728!2sShams%20education%20center!5e0!3m2!1sru!2sus!4v1763106901442!5m2!1sru!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            <p>
+                                <a target="_blank" href="https://maps.app.goo.gl/uzuRxacXuc5Kko887">
+                                    Farg'ona viloyati, Bag'dod tumani<br><strong>Mo'ljal Ishonch savdo markazi</strong>
+                                </a>
+                            </p>    
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div class="info-content">
+                            <h4>TELEFON</h4>
+                            <p>
+                                <a href="tel:+998916916699">+998 91 691 6699</a><br>
+                                <a href="tel:+998950926699">+998 95 092 6699</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">✉️</div>
+                        <div class="info-content">
+                            <h4>EMAIL</h4>
+                            <p>
+                                <a href="mailto:info@shams.uz">info@shams.uz</a><br>
+                                <a href="https://t.me/SHAMS_XM" target="_blank">@SHAMS_XM</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">⏰</div>
+                        <div class="info-content">
+                            <h4>ISH VAQTI</h4>
+                            <p><strong>Dushanba-Shanba:</strong> 06:00-20:00<br><strong>Yakshanba:</strong> Dam olish</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mega-banner">
+                <h2>🎁 30% CHEGIRMA!</h2>
+                <p>Do'stingiz bilan keling yoki 2+ kursga yoziling!</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>SHAMS O'QUV MARKAZI</h4>
+                <p>Xalqaro toifali o'qituvchilar va zamonaviy usullar bilan sifatli ta'lim.</p>
+                <p style="margin-top: 2rem; font-size: 1.1rem;">
+                    <strong style="color: #E31E24;">MANZIL:</strong><br>
+                    Farg'ona viloyati, Bag'dod tumani Ishonch savdo markazi 3-4- qavat<br>
+                    <strong>Mo'ljal Ishonch savdo markazi</strong>
+                </p>
+            </div>
+            <div class="footer-section">
+                <h4>SAHIFALAR</h4>
+                <ul>
+                    <li><a href="#" onclick="changePage('home'); return false;">Bosh sahifa</a></li>
+                    <li><a href="#" onclick="changePage('courses'); return false;">Kurslar</a></li>
+                    <li><a href="#" onclick="changePage('teachers'); return false;">O'qituvchilar</a></li>
+                    <li><a href="#" onclick="changePage('about'); return false;">Biz haqimizda</a></li>
+                    <li><a href="#" onclick="changePage('contact'); return false;">Bog'lanish</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>TOP KURSLAR</h4>
+                <ul>
+                    <li><a href="#" onclick="changePage('courses'); return false;">IELTS/Milliy sertifikat</a></li>
+                    <li><a href="#" onclick="changePage('courses'); return false;">Ingliz tili</a></li>
+                    <li><a href="#" onclick="changePage('courses'); return false;">Matematika</a></li>
+                    <li><a href="#" onclick="changePage('courses'); return false;">Koreys tili/TOPIK</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>ALOQA</h4>
+                <p>
+                    <strong style="color: #E31E24;">📞 TELEFON:</strong><br>
+                    +998 91 691 6699<br>
+                    +998 95 092 6699<br><br>
+                    <strong style="color: #E31E24;">⏰ ISH VAQTI:</strong><br>
+                    Dushanba-Shanba: 06:00-20:00
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2020 Shams O'quv Markazi. Mo'jjal Ishonch, Bag'dod, Farg'ona</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
